@@ -1,0 +1,24 @@
+[project]
+name = 'blockchain-loyalty-rewards-network'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.merchant-rewards-gateway]
+path = 'contracts/merchant-rewards-gateway.clar'
+clarity_version = 2
+epoch = 2.5
+
+[contracts.universal-points-ledger]
+path = 'contracts/universal-points-ledger.clar'
+clarity_version = 2
+epoch = 2.5
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
